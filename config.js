@@ -43,7 +43,7 @@ window.LOVE_CONFIG = {
 
   /* ---------- Music ----------
      The song plays through YouTube's own player, which starts closed. The
-     small arrow button opens it. Some phones need one tap on the video first.
+     small arrow button opens it. It never opens by itself.
      No video at all: save an MP3 you have the rights to as our-song.mp3 in
      the website folder (next to index.html) and it is used instead. */
   music: {
@@ -140,6 +140,7 @@ window.LOVE_CONFIG = {
   hints: {
     touch: "Drag to look around, pinch to come closer. Tap a gift or a note.",
     mouse: "Drag to look around, scroll to come closer. Click a gift or a note.",
+    music: "Tap the music button below to start our song.",     // only if the browser held the song back
     simple: "Tap a gift or a note to open it.",     // shown when a browser has no 3D
     allFound: "You found every surprise. There is one more.",
   },
