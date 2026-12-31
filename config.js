@@ -42,10 +42,10 @@ window.LOVE_CONFIG = {
 
 
   /* ---------- Music ----------
-     Audio only, no video: save an MP3 you have the rights to as our-song.mp3
-     in the website folder (next to index.html). It is used by itself and the
-     video never appears. While that file is not there, the song plays through
-     YouTube's own player, which YouTube requires to show its video. */
+     The song plays through YouTube's own player, which starts closed. The
+     small arrow button opens it. Some phones need one tap on the video first.
+     No video at all: save an MP3 you have the rights to as our-song.mp3 in
+     the website folder (next to index.html) and it is used instead. */
   music: {
     youtubeUrl: "https://youtu.be/__ZvXBf1rmw",
     audioFile: "our-song.mp3",
